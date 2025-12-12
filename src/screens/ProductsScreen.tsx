@@ -53,10 +53,10 @@ export default function ProductsScreen() {
     const baseList =
       normalizedSearch.length >= 3
         ? products.filter(product => {
-            const matchesTitle = product.title
+            const matchesTitle = product?.title
               .toLowerCase()
               .includes(normalizedSearch);
-            const matchesTags = product.tags?.some(tag =>
+            const matchesTags = product?.tags?.some(tag =>
               tag.toLowerCase().includes(normalizedSearch),
             );
 
